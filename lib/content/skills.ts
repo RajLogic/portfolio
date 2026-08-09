@@ -18,11 +18,6 @@ export const skillCategories: SkillCategory[] = [
     skills: ["AWS", "Docker", "Terraform", "HSM signing", "Zero-trust networking"],
   },
   {
-    name: "Tooling",
-    icon: Wrench,
-    skills: ["GitHub Actions"],
-  },
-  {
     name: "Certification & Learning",
     icon: Wrench,
     skills: ["Enterprise Design Thinking Practitioner", "Project Management Fundamentals", "GitHub Foundations Part 1 of 2"],
